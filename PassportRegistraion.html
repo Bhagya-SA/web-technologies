@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Passport registration</title>
+    <link rel = "icon" href = "passport.png">
+</head>
+<body>
+    <center>
+        <h1>Passport Registration</h1>
+        <marquee>Welcome to the Passport Registration Portal. Kindly fill in the required details to initiate your application process</marquee>
+    <img src =  "passport.png" height = "100"  width = "100"/>
+
+    </center>
+
+    <form action = "index.php" method = "POST">
+       
+        <label for = "register">Register to apply at *</label> <br />
+        <input type = "radio" id = "register" name = "register" />CPV Delhi <br/>
+        <input type = "radio" id = "register" name = "register" required/>Passport Office <br /> <br />
+
+        <label for = "office">Passport Office *</label> <br />
+         <small>(As per Present Residential Address)</small>
+        <select id = "office" required>
+                <option value = "select">---Select---</option>
+                <option value = "andhraPradesh">Andhra Pradesh</option>
+                <option value = "bihar">Bihar</option>
+                <option value = "chhattisgarh">Chhattisgarh</option>
+                <option value = "delhi">Delhi NCR</option>
+                <option value = "goa">Goa</option>
+                <option value = "gujarat">Gujarat</option>
+                <option value = "haryana">Haryana</option>
+                <option value = "Jharkhand">Jharkhand</option>
+                <option value = "Karnataka">Karnataka</option>
+                <option value = "kerala">Kerala</option>
+                <option value = "Madhya Pradesh">Madhya Pradesh</option>
+                <option value = "maharashtra">Maharashtra</option>
+                <option value = "odisha">Odisha</option>
+                <option value = "punjab">Punjab</option>
+                <option value = "rajasthan">Rajasthan</option>
+                <option value = "tamilNadu">Tamil Nadu</option>
+                <option value = "uttarPradesh">Uttar Pradesh</option>
+                <option value = "uttarkhand">Uttarkhand</option>
+                <option value = "westBengal">West Bengal</option>
+        </select> <br /> <br />
+       
+
+        <label for = "name">Given Name *</label> <br/>
+        <small>(Max 45 Charaters)</small>
+        <input type = "text" id = "name" required/> <br /> <br />
+
+        <label for = "surname">Surname *</label> <br />
+        <small>(Max 45 Characters)</small>
+        <input type = "text" id = "surname" required> <br />
+
+        <label for = "dob">Date Of Birth (DD/MM/YYYY)*</label>
+        <input type = "date" id = "dob" required> <br /> <br />
+
+        <label for = "mail">E-mail *<small>(Max 35 Characters)</small></label>
+        <input type = "email" id = "mail" required> <br /> <br />
+
+        <label for = "yorno">Do you want to your Login Id to be same as E-mail Id? *</label>
+        <input type = "radio" id = "yorno" name = "choose">Yes
+        <input type = "radio" id = "yorno" name = "choose">No <br /> <br />
+
+        <label for = "loginid">Login Id *</label>
+        <input type = "email" id = "loginid" required> <br /> <br />
+
+        <label for = "password">Password *</label> 
+        <input type = "password" id = "password" required> <br /> <br />
+
+        <label for = "hintquestion">Hint Question *</label>
+        <select id = "hintquestion">
+            <option value = "select">--------Select-------</option>
+            <option value = "q1">What is your mother's maiden name?</option>
+            <option value = "q2">What was the name of your first school</option>
+            <option value = "q3">What is your favorite place or city?</option>
+        </select> <br /> <br />
+
+        <label for = "hintans">Hint Answer *</label>
+        <input type = "text" id = "hintans" required> <br /> <br />
+
+        <label for = "character">Enter Characters Displayed *</label>
+        <input type = "text" id = "character" required>
+        <img src = "captcha.png" width = "400"/>  <br /> <br />
+
+        <button type = "submit">Register</button> <button type = "reset">Clear</button>
+
+        
+
+    </form>
+
+
+</body>
+</html>
